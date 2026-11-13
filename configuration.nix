@@ -95,7 +95,7 @@
   programs.niri = {
     enable = true;
   };
-
+  services.gvfs.enable = true;
   services.flatpak.enable = true;
 
  services.tuned.enable = true;
@@ -105,7 +105,6 @@
    environment.systemPackages = with pkgs; [
      helix 
      fastfetch
-     ghostty
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
    ];
    
