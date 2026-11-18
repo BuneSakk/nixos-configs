@@ -97,13 +97,11 @@
   };
   services.gvfs.enable = true;
   services.flatpak.enable = true;
-
- services.tuned.enable = true;
+  services.tuned.enable = true;
    
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
-     helix 
      fastfetch
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
    ];
