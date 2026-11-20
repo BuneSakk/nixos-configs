@@ -57,15 +57,20 @@ services.logind.settings.Login.HandlePowerKey = "suspend";
 services.displayManager.noctalia-greeter = {
   enable = true;
  settings = {
+  appearance = {
+    password_style = "random";
+    hide_logo = true;
+    font_family = "Maple Mono NF";
+  };
   clock = {
     enabled = true;
-    time_font_size = 48; 
-    date_font_size = 14;
+    time_font_size = 98; 
+    date_font_size = 40;
   };
     cursor = {
       theme = "bibata";
       size = 24;
-      path = "/home/arnav/.local/share/icons/bibata";
+      path = "/home/arnav/.local/share/icons/";
     };
   };
 };
