@@ -8,6 +8,8 @@
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
+      inputs.noctalia-greeter.nixosModules.default
+      inputs.umbriel.nixosModules.default
     ];
 
   
@@ -50,7 +52,24 @@
     LC_TIME = "en_IN";
   };
 
-  services.displayManager.ly.enable = true;
+services.logind.settings.Login.HandlePowerKey = "suspend";
+
+services.displayManager.noctalia-greeter = {
+  enable = true;
+ settings = {
+  clock = {
+    enabled = true;
+    time_font_size = 48; 
+    date_font_size = 14;
+  };
+    cursor = {
+      theme = "bibata";
+      size = 24;
+      path = "/home/arnav/.local/share/icons/bibata";
+    };
+  };
+};
+
 
   # Configure keymap in X11
   services.xserver.xkb = {
@@ -92,17 +111,15 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
-  programs.niri = {
-    enable = true;
-  };
   services.gvfs.enable = true;
   services.flatpak.enable = true;
   services.tuned.enable = true;
+  programs.umbriel.enable = true;
    
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
-     fastfetch
+     microfetch
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
    ];
    
