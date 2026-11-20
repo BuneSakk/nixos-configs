@@ -58,13 +58,6 @@
         mode = "2880x1800@120.000";
         scale = 1.75;
         hdr = "auto";
-        workspaces = [
-                "१"
-                "२"
-                 "३"
-                 "४"
-                 "५"
-       ];          
       };
       input = {
         touchpad = {
@@ -100,7 +93,7 @@
      }
    ];
 
-     window_rule = [
+       window_rule = [
 
        {
         blur = true;
@@ -141,7 +134,7 @@
         "Mod+I" = "spawn noctalia msg settings-toggle";
         "Mod+E" = "spawn luciole";
         "Mod+B" = "spawn firefox";
-        "Mod+F" = "window-toggle-maximize";
+        "Mod+F" = "window-toggle-maximize-to-edges";
         "Mod+Left" = "window-focus-left";
         "Mod+Right" = "window-focus-right";
         "Mod+Up" = "window-focus-up";
@@ -158,7 +151,6 @@
         "Mod+Shift+6" = "window-move-to-workspace 6";
         "Mod+Shift+7" = "window-move-to-workspace 7";
         "Mod+Shift+8" = "window-move-to-workspace 8";
-        "Mod+Shift+9" = "window-move-to-workspace 9";
         "Mod+1" = "workspace-switch 1";
         "Mod+2" = "workspace-switch 2";
         "Mod+3" = "workspace-switch 3";
@@ -167,7 +159,6 @@
         "Mod+6" = "workspace-switch 6";
         "Mod+7" = "workspace-switch 7";
         "Mod+8" = "workspace-switch 8";
-        "Mod+9" = "workspace-switch 9";
         "Mod+T" = "window-toggle-floating";
         "Mod+Alt+Space" = "scratchpad-toggle";
         "Mod+Shift+Space" = "window-toggle-scratchpad";
