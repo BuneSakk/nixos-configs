@@ -54,11 +54,17 @@
     enable = true;
     settings = {
       general.autostart = [ "noctalia" ];
-      layout.gap = 0;
       output.eDP-1 = {
         mode = "2880x1800@120.000";
         scale = 1.75;
         hdr = "auto";
+        workspaces = [
+                "१"
+                "२"
+                 "३"
+                 "४"
+                 "५"
+       ];          
       };
       input = {
         touchpad = {
@@ -111,8 +117,17 @@
       match.app_id = "^dev.noctalia.luciole$";
       default_floating = true;
      }
- 
+
+     {
+       match.app_id = "firefox";
+       default_maximize = true;
+     }
+      
    ];
+ 
+      layout = {
+          gap = 0;
+      };
       
       keybinds = {
         "Mod+Return" = "spawn ghostty";
