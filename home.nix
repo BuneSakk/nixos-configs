@@ -98,7 +98,7 @@
 
        {
         blur = true;
-        blur_optimized = true;
+        blur_optimized = false;
        }
   
 
@@ -110,7 +110,6 @@
      {
       match.app_id = "^dev.noctalia.luciole$";
       default_floating = true;
-      blur_optimized = false;
      }
  
    ];
