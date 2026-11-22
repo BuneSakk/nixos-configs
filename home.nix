@@ -43,9 +43,10 @@
         starship init fish | source
       '';
     shellAliases = {
-      rebuild = "sudo nixos-rebuild switch";
-      edit = "sudo -E hx";
-      update = "sudo nix flake update --flake /etc/nixos/ && nix-channel --update && sudo nixos-rebuild switch";
+      rebuild = "nh os switch";
+      sedit = "sudo -E hx";
+      edit = "hx";
+      update = "nh os swtich --update";
       
     };
   };
