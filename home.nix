@@ -165,6 +165,7 @@
         "Mod+T" = "window-toggle-floating";
         "Mod+Alt+Space" = "scratchpad-toggle";
         "Mod+Shift+Space" = "window-toggle-scratchpad";
+        "Alt+Tab" = "spawn noctalia msg window-switcher";
         "Mod+Comma" = "spawn noctalia msg panel-toggle control-center";
         "Mod+Period" = "spawn noctalia msg panel-toggle launcher /emo ";
         "Mod+Escape" = "spawn noctalia msg panel-toggle session";
