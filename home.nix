@@ -190,6 +190,7 @@
     btop
     dwt1-shell-color-scripts
     starship
+    discord
     bat 
     papers
     showtime
