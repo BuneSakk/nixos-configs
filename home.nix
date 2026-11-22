@@ -41,6 +41,7 @@
     interactiveShellInit = ''
         set fish_greeting
         starship init fish | source
+        colorscript --random
       '';
     shellAliases = {
       rebuild = "nh os switch";
@@ -186,6 +187,7 @@
   home.packages = with pkgs; [
     helix
     btop
+    dwt1-shell-color-scripts
     starship
     bat 
     papers
