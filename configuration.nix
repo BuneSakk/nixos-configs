@@ -118,6 +118,7 @@ services.displayManager.noctalia-greeter = {
   nixpkgs.config.allowUnfree = true;
 
   services.gvfs.enable = true;
+  services.thermald.enable = true;
   services.flatpak.enable = true;
   services.tuned.enable = true;
   programs.umbriel.enable = true;
