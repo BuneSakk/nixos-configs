@@ -84,6 +84,7 @@
        corner_radius = 0;
      };
 
+     
      layer_rule = [
        {
         match.namespace = ''^noctalia-(bar-[^"]+|notification|dock|panel|attached-panel|osd)$'';

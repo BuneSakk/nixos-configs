@@ -10,6 +10,7 @@
       ./hardware-configuration.nix
       inputs.noctalia-greeter.nixosModules.default
       inputs.umbriel.nixosModules.default
+      inputs.luciole.nixosModules.default
     ];
 
   
@@ -120,7 +121,23 @@ services.displayManager.noctalia-greeter = {
   services.flatpak.enable = true;
   services.tuned.enable = true;
   programs.umbriel.enable = true;
+  programs.luciole.enable = true;
   services.gnome.gnome-keyring.enable = true;
+
+  xdg.portal = {
+  enable = true;
+  config.umbriel = {
+    default = [ "umbriel" "gtk" ];
+    "org.freedesktop.impl.portal.FileChooser" = [ "luciole" ];
+  };
+  };
+
+   programs.nh = {
+    enable = true;
+    clean.enable = true;
+    clean.extraArgs = "--keep-since 2d --keep 3";
+    flake = "/home/arnav/Projects/nixos";
+  };
    
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
