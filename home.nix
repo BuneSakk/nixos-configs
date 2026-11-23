@@ -193,8 +193,8 @@
     starship
     discord
     bat
-    nixd
-    nil
+    nixd # zed lsp 
+    nil  # zed lsp 
     papers
     showtime
     loupe
