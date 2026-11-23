@@ -189,6 +189,7 @@
     helix
     btop
     dwt1-shell-color-scripts
+    zed-editor
     starship
     discord
     bat 
