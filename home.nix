@@ -47,7 +47,7 @@
       rebuild = "nh os switch";
       sedit = "sudo -E hx";
       edit = "hx";
-      update = "nh os swtich --update";
+      update = "nh os switch --update";
       
     };
   };
