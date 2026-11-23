@@ -192,7 +192,9 @@
     zed-editor
     starship
     discord
-    bat 
+    bat
+    nixd
+    nil
     papers
     showtime
     loupe
