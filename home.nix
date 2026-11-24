@@ -85,11 +85,6 @@
        outer_border_width = 0;
        prefer_no_csd = true;
        corner_radius = 7;
-
-       blur = {
-        enabled = true;
-        radius = 30;
-       };
      };
 
 
