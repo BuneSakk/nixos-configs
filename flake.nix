@@ -1,20 +1,19 @@
 {
+
   inputs = {
-    nixpkgs.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
+    nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    noctalia = {
-      url = "github:noctalia-dev/noctalia";
-      inputs.nixpkgs.follows = "nixpkgs"; # this line is optional, prevents downloading two versions of nixpkgs but disables cache
-    };
-    noctalia-greeter = {
-       url = "github:noctalia-dev/noctalia-greeter";
-       inputs.nixpkgs.follows = "nixpkgs";
-    };
-    umbriel.url = "github:noctalia-dev/umbriel";
-    luciole.url = "github:noctalia-dev/luciole";
+
+
+    noctalia.url = "github:noctalia-dev/noctalia/cachix";
+
+
+    umbriel.url = "github:noctalia-dev/umbriel/cachix";
+    luciole.url = "github:noctalia-dev/luciole/cachix";
+
   };
   outputs = { self, nixpkgs, home-manager, ... } @ inputs:
     {

@@ -5,8 +5,8 @@
    imports = [
      inputs.umbriel.homeModules.default
      inputs.luciole.homeModules.default
-   ];  
- 
+   ];
+
    home.username = "arnav";
    home.homeDirectory = "/home/arnav";
    home.stateVersion = "26.05";
@@ -17,7 +17,7 @@
        rebuild = "sudo nixos-rebuild switch";
      };
    };
- 
+
   programs.ghostty = {
    enable = true;
    settings = {
@@ -27,7 +27,7 @@
      theme = "/home/arnav/.config/ghostty/themes/noctalia";
    };
   };
-  
+
   programs.git = {
    enable = true;
    settings.user = {
@@ -48,7 +48,7 @@
       sedit = "sudo -E hx";
       edit = "hx";
       update = "nh os switch --update";
-      
+
     };
   };
 
@@ -86,7 +86,7 @@
        corner_radius = 0;
      };
 
-     
+
      layer_rule = [
        {
         match.namespace = ''^noctalia-(bar-[^"]+|notification|dock|panel|attached-panel|osd)$'';
@@ -102,7 +102,7 @@
         blur = true;
         blur_optimized = false;
        }
-  
+
 
      {
        match.app_id = "^dev.noctalia.Noctalia$";
@@ -118,13 +118,13 @@
        match.app_id = "firefox";
        default_maximize = true;
      }
-      
+
    ];
- 
+
       layout = {
           gap = 0;
       };
-      
+
       keybinds = {
         "Mod+Return" = "spawn ghostty";
         "Mod+Q" = "window-close";
@@ -180,11 +180,11 @@
         "XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up"; allow_when_locked = true; };
         "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down"; allow_when_locked = true; };
       };
-    };  
+    };
   };
 
 
-        
+
   home.packages = with pkgs; [
     helix
     btop
@@ -193,8 +193,8 @@
     starship
     discord
     bat
-    nixd # zed lsp 
-    nil  # zed lsp 
+    nixd # zed lsp
+    nil  # zed lsp
     papers
     showtime
     loupe

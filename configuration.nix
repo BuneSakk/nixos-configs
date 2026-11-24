@@ -5,15 +5,20 @@
 { inputs, config, pkgs, ... }:
 
 {
+
+  nix.settings = {
+    extra-substituters = [ "https://noctalia.cachix.org" ];
+    extra-trusted-public-keys = [ "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4=" ];
+  };
+
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
-      inputs.noctalia-greeter.nixosModules.default
       inputs.umbriel.nixosModules.default
       inputs.luciole.nixosModules.default
     ];
 
-  
+
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
@@ -57,6 +62,7 @@ services.logind.settings.Login.HandlePowerKey = "suspend";
 
 services.displayManager.noctalia-greeter = {
   enable = true;
+  package = pkgs.noctalia-greeter;
  settings = {
   appearance = {
     password_style = "random";
@@ -65,7 +71,7 @@ services.displayManager.noctalia-greeter = {
   };
   clock = {
     enabled = true;
-    time_font_size = 98; 
+    time_font_size = 98;
     date_font_size = 40;
   };
     cursor = {
@@ -139,20 +145,20 @@ services.displayManager.noctalia-greeter = {
     clean.extraArgs = "--keep-since 2d --keep 3";
     flake = "/home/arnav/Projects/nixos";
   };
-   
+
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
      microfetch
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
    ];
-   
+
    fonts.packages = with pkgs; [
    maple-mono.NF
-   ];  
+   ];
 
    nix.settings.experimental-features = [ "nix-command" "flakes" ];
-       
+
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
   # programs.mtr.enable = true;
