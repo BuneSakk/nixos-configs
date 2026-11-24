@@ -167,7 +167,7 @@
         "Mod+Shift+Space" = "window-toggle-scratchpad";
         "Alt+Tab" = "spawn noctalia msg window-switcher";
         "Mod+Comma" = "spawn noctalia msg panel-toggle control-center";
-        "Mod+Period" = "spawn noctalia msg panel-toggle launcher /emo ";
+        "Mod+Period" = "spawn noctalia msg panel-toggle launcher '/emo '";
         "Mod+Escape" = "spawn noctalia msg panel-toggle session";
         "Mod+P" = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel";
         "Mod+A" = "spawn noctalia msg caffeine-toggle";
