@@ -23,6 +23,7 @@
    settings = {
      font-family = "Maple Mono NF";
      font-size = 12;
+     background-opacity = 0.8;
      command = "fish";
      theme = "/home/arnav/.config/ghostty/themes/noctalia";
    };
@@ -83,7 +84,12 @@
        border_width = 0;
        outer_border_width = 0;
        prefer_no_csd = true;
-       corner_radius = 0;
+       corner_radius = 7;
+
+       blur = {
+        enabled = true;
+        radius = 30;
+       };
      };
 
 
@@ -122,7 +128,8 @@
    ];
 
       layout = {
-          gap = 0;
+          gap = 5;
+          mode = "dwindle";
       };
 
       keybinds = {
