@@ -74,7 +74,7 @@
           hide_timeout_ms = 3000;
         };
         focus = {
-          follows_mouse = "always";
+          follows_mouse = "sloppy";
           follows_mouse_max_scroll = 0;
         };
       };
@@ -196,12 +196,12 @@
     helix
     btop
     dwt1-shell-color-scripts
-    zed-editor
+    vscode
     starship
     discord
     bat
-    nixd # zed lsp
-    nil  # zed lsp
+    nixd
+    nil 
     papers
     showtime
     loupe
