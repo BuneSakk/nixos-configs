@@ -23,7 +23,6 @@
    settings = {
      font-family = "Maple Mono NF";
      font-size = 12;
-     background-opacity = 0.8;
      command = "fish";
      theme = "/home/arnav/.config/ghostty/themes/noctalia";
    };
