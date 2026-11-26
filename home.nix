@@ -105,6 +105,13 @@
        }
 
 
+       {
+        match.is_alone = true;
+        match.is_only_window = true;
+        default_maximize = true;
+       }
+
+
      {
        match.app_id = "^dev.noctalia.Noctalia$";
        default_floating = true;
@@ -124,7 +131,6 @@
 
       layout = {
           gap = 5;
-          mode = "dwindle";
       };
 
       keybinds = {
