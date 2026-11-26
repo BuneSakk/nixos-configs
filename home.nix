@@ -60,6 +60,7 @@
         mode = "2880x1800@120.000";
         scale = 1.75;
         hdr = "auto";
+        workspaces = [ "🛖" "🐄" "💤" "🐑" "🐊" ];
       };
       input = {
         touchpad = {
