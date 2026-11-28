@@ -11,12 +11,6 @@
    home.homeDirectory = "/home/arnav";
    home.stateVersion = "26.05";
 
-   programs.bash = {
-     enable = true;
-     shellAliases = {
-       rebuild = "sudo nixos-rebuild switch";
-     };
-   };
 
   programs.ghostty = {
    enable = true;
@@ -24,7 +18,7 @@
      font-family = "Maple Mono NF";
      font-size = 12;
      command = "fish";
-     theme = "/home/arnav/.config/ghostty/themes/noctalia";
+     theme = "~/.config/ghostty/themes/noctalia";
    };
   };
 
@@ -79,12 +73,19 @@
           follows_mouse_max_scroll = 0;
         };
       };
-
+ 
+     include.optional = {
+       files = [
+        "~/.config/umbriel/noctalia.toml"
+       ];
+     };
+     
      appearance = {
        border_width = 0;
        outer_border_width = 0;
        prefer_no_csd = true;
        corner_radius = 7;
+       title_bar.mode = "on";
      };
 
 
