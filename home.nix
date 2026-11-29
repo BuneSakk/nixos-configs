@@ -65,8 +65,8 @@
           disable_while_typing = true;
         };
         cursor = {
-          theme = "bibata";
-          size = 24;
+          theme = "ComixCursors-White";
+          size = 40;
           follows_focus = true;
           hide_when_typing = true;
           hide_timeout_ms = 3000;
