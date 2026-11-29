@@ -87,7 +87,7 @@
        border_width = 0;
        outer_border_width = 0;
        prefer_no_csd = true;
-       corner_radius = 0;
+       corner_radius = 10;
      };
 
 
