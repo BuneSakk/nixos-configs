@@ -3,7 +3,7 @@
  {
 
    imports = [
-     ../home-modules
+     ../../modules/home
    ];
 
    home.username = "arnav";

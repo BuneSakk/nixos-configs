@@ -28,7 +28,7 @@
               useGlobalPkgs = true;
               useUserPackages = true;
               extraSpecialArgs = { inherit inputs; }; #If you want access to inputs in your home.nix
-              users.arnav = ./home-manager/home.nix; # replace <USERNAME> with your actual username
+              users.arnav = ./host/laptop/home.nix; # replace <USERNAME> with your actual username
             };
           }
         ];
