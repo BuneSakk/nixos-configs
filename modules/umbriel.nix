@@ -1,53 +1,10 @@
 { inputs, config, pkgs, ... }:
 
- {
-
-   imports = [
+{
+    imports = [
      inputs.umbriel.homeModules.default
      inputs.luciole.homeModules.default
    ];
-
-   home.username = "arnav";
-   home.homeDirectory = "/home/arnav";
-   home.stateVersion = "26.05";
-
-
-  programs.ghostty = {
-   enable = true;
-   settings = {
-     font-family = "Maple Mono NF";
-     font-size = 12;
-     command = "fish";
-     theme = "~/.config/ghostty/themes/noctalia";
-   };
-  };
-
-  programs.git = {
-   enable = true;
-   settings.user = {
-     name  = "BuneSakk";
-     email = "arnavsin0511@gmail.com";
-    };
-  };
-
-  programs.fish = {
-    enable = true;
-    interactiveShellInit = ''
-        set fish_greeting
-        starship init fish | source
-        colorscript --random
-      '';
-    shellAliases = {
-      rebuild = "nh os switch";
-      sedit = "sudo -E hx";
-      edit = "hx";
-      update = "nh os switch --update";
-      ls="eza -l --color=always --group-directories-first --icons=always"; 
-      la="eza -al --color=always --group-directories-first --icons=always";  
-      lt="eza -T --color=always --group-directories-first --icons=always"; 
-      lta="eza -aT --color=always --group-directories-first --icons=always"; 
-    };
-  };
 
   programs.umbriel = {
     enable = true;
@@ -187,24 +144,4 @@
       };
     };
   };
-
-
-
-  home.packages = with pkgs; [
-    helix
-    btop
-    dwt1-shell-color-scripts
-    vscode
-    starship
-    devenv
-    discord
-    bat
-    nixd
-    eza
-    nil 
-    papers
-    showtime
-    loupe
-  ];
-
- }
+}

@@ -21,14 +21,14 @@
         system = "x86_64-linux";
         specialArgs = { inherit inputs; };
         modules = [
-          ./configuration.nix
+          ./host/laptop/configuration.nix
           home-manager.nixosModules.default
           {
             home-manager = {
               useGlobalPkgs = true;
               useUserPackages = true;
               extraSpecialArgs = { inherit inputs; }; #If you want access to inputs in your home.nix
-              users.arnav = ./home.nix; # replace <USERNAME> with your actual username
+              users.arnav = ./home-manager/home.nix; # replace <USERNAME> with your actual username
             };
           }
         ];
