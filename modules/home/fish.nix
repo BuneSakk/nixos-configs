@@ -5,8 +5,8 @@
     enable = true;
     interactiveShellInit = ''
         set fish_greeting
-        starship init fish | source
         colorscript --random
+        starship init fish | source
       '';
     shellAliases = {
       rebuild = "nh os switch";

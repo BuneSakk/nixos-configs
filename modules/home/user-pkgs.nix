@@ -6,7 +6,6 @@
     btop
     dwt1-shell-color-scripts
     vscode
-    starship
     devenv
     discord
     bat
