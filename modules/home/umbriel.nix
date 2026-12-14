@@ -52,6 +52,7 @@
          brightness = 1;
          contrast = 1.5;
          saturation = 1.8;
+         client_requests = false;
        };
      };
 
