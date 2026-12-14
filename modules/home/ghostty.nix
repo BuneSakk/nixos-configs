@@ -9,6 +9,7 @@
      command = "fish";
      theme = "~/.config/ghostty/themes/noctalia";
      background-opacity = 0.8;
+     confirm-close-surface = false;
    };
   };
 }
