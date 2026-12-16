@@ -17,6 +17,12 @@
   };
   outputs = { self, nixpkgs, home-manager, ... } @ inputs:
     {
+      templates = {
+        rust = {
+          description = "This guy right here, is a rust devshell template.";
+          path = "./templates/rust";
+        };
+      };
       nixosConfigurations.komrade = nixpkgs.lib.nixosSystem { # replace <HOSTNAME> with your actual hostname
         system = "x86_64-linux";
         specialArgs = { inherit inputs; };
