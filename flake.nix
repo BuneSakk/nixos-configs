@@ -20,7 +20,7 @@
       templates = {
         rust = {
           description = "This guy right here, is a rust devshell template.";
-          path = "./templates/rust";
+          path = ./templates/rust;
         };
       };
       nixosConfigurations.komrade = nixpkgs.lib.nixosSystem { # replace <HOSTNAME> with your actual hostname
