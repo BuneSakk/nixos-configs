@@ -3,7 +3,6 @@
 {
   imports = [
     ./ghostty.nix
-    ./services.nix
     ./fish.nix
     ./git.nix
     ./umbriel.nix
