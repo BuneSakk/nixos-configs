@@ -126,10 +126,9 @@ services.displayManager.noctalia-greeter = {
   services.gvfs.enable = true;
   services.thermald.enable = true;
   services.flatpak.enable = true;
+  services.tuned.enable = true;
   programs.umbriel.enable = true;
   programs.luciole.enable = true;
-  services.upower.enable = true;
-  services.auto-cpufreq.enable = true;
   services.gnome.gnome-keyring.enable = true;
 
   xdg.portal = {
@@ -151,7 +150,6 @@ services.displayManager.noctalia-greeter = {
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
      microfetch
-     auto-cpufreq
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
    ];
 
