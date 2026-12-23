@@ -91,6 +91,22 @@
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
       }
     },
+    "nixpkgs_5": {
+      "locked": {
+        "lastModified": 1794386569,
+        "narHash": "sha256-x9sADJvoVG0L6RejZB+/BB4YiGZFBZrfTlhF4uBq1tQ=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "d4f25a3e562008648d45bcf2d70bcc7422cad84e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "noctalia": {
       "inputs": {
         "nixpkgs": "nixpkgs_3"
@@ -116,7 +132,8 @@
         "luciole": "luciole",
         "nixpkgs": "nixpkgs_2",
         "noctalia": "noctalia",
-        "umbriel": "umbriel"
+        "umbriel": "umbriel",
+        "ytm-rs": "ytm-rs"
       }
     },
     "umbriel": {
@@ -157,6 +174,24 @@
       "original": {
         "owner": "noctalia-dev",
         "repo": "xdg-desktop-portal-umbriel",
+        "type": "github"
+      }
+    },
+    "ytm-rs": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_5"
+      },
+      "locked": {
+        "lastModified": 1798000628,
+        "narHash": "sha256-JdlAgBSMBcUhQJH1znpKSp8GZilTOj4oCB2XXLCyk/E=",
+        "owner": "grapedjuice",
+        "repo": "ytm-rs",
+        "rev": "c750d7ef19dcb5d7f2eb160d87a8499ec1e2589f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "grapedjuice",
+        "repo": "ytm-rs",
         "type": "github"
       }
     }

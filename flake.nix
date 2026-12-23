@@ -9,8 +9,7 @@
 
 
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
-
-
+    ytm-rs.url = "github:grapedjuice/ytm-rs";
     umbriel.url = "github:noctalia-dev/umbriel/cachix";
     luciole.url = "github:noctalia-dev/luciole/cachix";
 

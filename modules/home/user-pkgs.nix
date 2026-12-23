@@ -1,4 +1,4 @@
-{pkgs, ...}:
+{pkgs, inputs, ...}:
 
 {
   home.packages = with pkgs; [
@@ -8,6 +8,7 @@
     vscode
     devenv
     discord
+    inputs.ytm-rs.packages.${pkgs.stdenv.hostPlatform.system}.default
     bat
     nixd
     eza
