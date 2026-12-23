@@ -47,7 +47,7 @@
        prefer_no_csd = true;
        corner_radius = 15;
        blur = {
-         passes = 4;
+         passes = 5;
          radius = 15;
          noise = 0.02;
          brightness = 1;
