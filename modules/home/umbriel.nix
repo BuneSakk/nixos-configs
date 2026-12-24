@@ -50,9 +50,6 @@
          passes = 2;
          radius = 3;
          noise = 0.02;
-         brightness = 1;
-         contrast = 1.5;
-         saturation = 1.8;
          client_requests = false;
        };
      };
