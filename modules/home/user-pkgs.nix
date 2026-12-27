@@ -6,7 +6,6 @@
     btop
     dwt1-shell-color-scripts
     vscode
-    devenv
     discord
     inputs.ytm-rs.packages.${pkgs.stdenv.hostPlatform.system}.default
     bat

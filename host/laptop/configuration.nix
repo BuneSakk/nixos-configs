@@ -123,7 +123,7 @@ services.displayManager.noctalia-greeter = {
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
-
+  programs.tack.enable = true;
   services.gvfs.enable = true;
   services.thermald.enable = true;
   services.flatpak.enable = true;

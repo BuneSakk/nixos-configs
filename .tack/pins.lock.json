@@ -1,0 +1,62 @@
+{
+  "$declared": {
+    "home-manager": "github:nix-community/home-manager",
+    "luciole": "github:noctalia-dev/luciole/cachix",
+    "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
+    "noctalia": "github:noctalia-dev/noctalia/cachix",
+    "umbriel": "github:noctalia-dev/umbriel/cachix",
+    "ytm-rs": "github:grapedjuice/ytm-rs"
+  },
+  "home-manager": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "home-manager",
+    "rev": "e05b268846553278ff4a10ab21686c80ccd9547a",
+    "narHash": "sha256-ch9pyThdDWHOs9VjXe6V+c+N6cGraKo5vWpSzxM32To=",
+    "lastModified": 1798366254,
+    "public": true
+  },
+  "luciole": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "luciole",
+    "rev": "d664822f8de220b2b9262e0adf960dabed0460b1",
+    "narHash": "sha256-ce6qI5kSgEwhtVjfm6Hf9IRg2iPSXB5HSNiNTEXI/gY=",
+    "lastModified": 1798345921,
+    "public": true
+  },
+  "nixpkgs": {
+    "type": "tarball",
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1152056.08188e722768/nixexprs.tar.zst?lastModified=1798271609&rev=08188e72276848880a783b2a36619fe3766f3173",
+    "rev": "08188e72276848880a783b2a36619fe3766f3173",
+    "narHash": "sha256-ImXzMF0uU8QIoXfKlrcpfTsa22ICVBPxGHyh2TgRhAQ=",
+    "lastModified": 1798271609
+  },
+  "noctalia": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "noctalia",
+    "rev": "d07941ef234278f1c7d181b8e65d1474ab6bee6b",
+    "narHash": "sha256-5Kp8tdc6dSGBpOJzIsYgCo4npYW0H03ATncCq6VWjuM=",
+    "lastModified": 1798345913,
+    "public": true
+  },
+  "umbriel": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "umbriel",
+    "rev": "19e814cae20129755d3d038484bfda4739b05dfd",
+    "narHash": "sha256-FMK/OIAdJf9kRR6lbqtvlUrzb5tSnkIugaZvkO3+yu4=",
+    "lastModified": 1798368307,
+    "public": true
+  },
+  "ytm-rs": {
+    "type": "github",
+    "owner": "grapedjuice",
+    "repo": "ytm-rs",
+    "rev": "0fcb9a8a38ee0453826ce65834168146b17d88c8",
+    "narHash": "sha256-CQ1+t9U6O+hdEswWpj2lP5AZCGVSnUQ4AU8gktgykeg=",
+    "lastModified": 1798357896,
+    "public": true
+  }
+}
