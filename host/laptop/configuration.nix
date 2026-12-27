@@ -148,6 +148,7 @@ services.displayManager.noctalia-greeter = {
   config.umbriel = {
     default = [ "umbriel" "gtk" ];
     "org.freedesktop.impl.portal.FileChooser" = [ "luciole" ];
+    "org.freedesktop.impl.portal.Secret" = ["gnome-keyring"];
   };
   };
 
