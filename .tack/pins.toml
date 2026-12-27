@@ -81,6 +81,3 @@ url = "github:noctalia-dev/noctalia/cachix"
 
 [inputs.umbriel]
 url = "github:noctalia-dev/umbriel/cachix"
-
-[inputs.ytm-rs]
-url = "github:grapedjuice/ytm-rs"

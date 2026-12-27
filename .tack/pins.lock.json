@@ -4,8 +4,7 @@
     "luciole": "github:noctalia-dev/luciole/cachix",
     "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
     "noctalia": "github:noctalia-dev/noctalia/cachix",
-    "umbriel": "github:noctalia-dev/umbriel/cachix",
-    "ytm-rs": "github:grapedjuice/ytm-rs"
+    "umbriel": "github:noctalia-dev/umbriel/cachix"
   },
   "home-manager": {
     "type": "github",
@@ -48,15 +47,6 @@
     "rev": "19e814cae20129755d3d038484bfda4739b05dfd",
     "narHash": "sha256-FMK/OIAdJf9kRR6lbqtvlUrzb5tSnkIugaZvkO3+yu4=",
     "lastModified": 1798368307,
-    "public": true
-  },
-  "ytm-rs": {
-    "type": "github",
-    "owner": "grapedjuice",
-    "repo": "ytm-rs",
-    "rev": "0fcb9a8a38ee0453826ce65834168146b17d88c8",
-    "narHash": "sha256-CQ1+t9U6O+hdEswWpj2lP5AZCGVSnUQ4AU8gktgykeg=",
-    "lastModified": 1798357896,
     "public": true
   }
 }

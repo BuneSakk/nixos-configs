@@ -7,7 +7,6 @@
     dwt1-shell-color-scripts
     vscode
     discord
-    inputs.ytm-rs.packages.${pkgs.stdenv.hostPlatform.system}.default
     bat
     nixd
     eza

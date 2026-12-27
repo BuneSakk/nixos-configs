@@ -133,6 +133,16 @@ services.displayManager.noctalia-greeter = {
   services.auto-cpufreq.enable = true;
   services.gnome.gnome-keyring.enable = true;
 
+  # App images
+  programs.appimage = {
+    enable = true;
+    binfmt = true;
+    package = pkgs.appimage-run.override {
+      extraPkgs = pkgs: [ pkgs.webkitgtk_4_1  pkgs.libsoup_3];
+    }
+    ;
+  };
+
   xdg.portal = {
   enable = true;
   config.umbriel = {
