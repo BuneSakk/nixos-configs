@@ -130,7 +130,7 @@ services.displayManager.noctalia-greeter = {
   programs.umbriel.enable = true;
   programs.luciole.enable = true;
   services.upower.enable = true;
-  services.auto-cpufreq.enable = true;
+  services.power-profiles-daemon.enable = true;
   services.gnome.gnome-keyring.enable = true;
 
 
@@ -172,7 +172,6 @@ services.displayManager.noctalia-greeter = {
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
      microfetch
-     auto-cpufreq
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
    ];
 
