@@ -133,6 +133,15 @@ services.displayManager.noctalia-greeter = {
   services.auto-cpufreq.enable = true;
   services.gnome.gnome-keyring.enable = true;
 
+
+
+  hardware.graphics = {
+    enable = true;
+    extraPackages = with pkgs; [
+      vpl-gpu-rt 
+    ];
+  };
+
   # App images
   programs.appimage = {
     enable = true;
