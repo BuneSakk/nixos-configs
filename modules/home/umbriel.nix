@@ -111,7 +111,7 @@
         "Mod+L" = "spawn noctalia msg session lock ";
         "Mod+I" = "spawn noctalia msg settings-toggle";
         "Mod+E" = "spawn luciole";
-        "Mod+B" = "spawn firefox";
+        "Mod+B" = "spawn /home/arnav/AppImages/helium.appimage";
         "Mod+F" = "window-toggle-maximize-to-edges";
         "Mod+Left" = "window-focus-left";
         "Mod+Right" = "window-focus-right";
