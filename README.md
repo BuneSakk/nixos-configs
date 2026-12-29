@@ -17,7 +17,7 @@ Belcome to bunix, the most beautiful koonfig of my time.
 # Apps
 
 - Browser - helium ( app image )
-- Music Player - ytm-rs ( app-image )
+- Music Player - ytm-rs/sonora ( app-image )
 - Editor - vscode, helix
 - File Manager - luciole 
 - Terminal Shell - fish ( with starship )
