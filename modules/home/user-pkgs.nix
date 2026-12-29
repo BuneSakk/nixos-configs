@@ -6,7 +6,6 @@
     btop
     dwt1-shell-color-scripts
     vscode
-    discord
     bat
     nixd
     eza
