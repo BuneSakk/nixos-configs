@@ -7,8 +7,8 @@
 {
 
   nix.settings = {
-    extra-substituters = [ "https://noctalia.cachix.org" ];
-    extra-trusted-public-keys = [ "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4=" ];
+    extra-substituters = [ "https://noctalia.cachix.org" "https://packages.gundulabs.com/nix" ];
+    extra-trusted-public-keys = [ "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4=" "packages.gundulabs.com-1:uY5WonaqWCfZZgW0ICD5iCOKYykuy/8uwKko9g2z0AQ=" ];
   };
 
   imports =
@@ -16,6 +16,7 @@
       ./hardware-configuration.nix
       inputs.umbriel.nixosModules.default
       inputs.luciole.nixosModules.default
+      inputs.gaze.nixosModules.default
     ];
 
 
@@ -132,6 +133,13 @@ services.displayManager.noctalia-greeter = {
   services.upower.enable = true;
   services.power-profiles-daemon.enable = true;
   services.gnome.gnome-keyring.enable = true;
+
+
+  # Gaze - Face Unlock
+  services.gaze = {
+    enable = true;
+    gui.enable = true;
+  };
 
 
 

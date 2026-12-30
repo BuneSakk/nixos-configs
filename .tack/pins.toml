@@ -81,3 +81,6 @@ url = "github:noctalia-dev/noctalia/cachix"
 
 [inputs.umbriel]
 url = "github:noctalia-dev/umbriel/cachix"
+
+[inputs.gaze]
+url = "github:GunduLabs/gaze/v0.7.0"
