@@ -10,9 +10,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "e05b268846553278ff4a10ab21686c80ccd9547a",
-    "narHash": "sha256-ch9pyThdDWHOs9VjXe6V+c+N6cGraKo5vWpSzxM32To=",
-    "lastModified": 1798366254,
+    "rev": "aaa657384d20b27b73f9303f87eebc898d41034c",
+    "narHash": "sha256-IizZdE5OPn1KCzyF2jpaGKqyQOIrEnoJJxgxK4JD1X0=",
+    "lastModified": 1798619891,
     "public": true
   },
   "luciole": {
@@ -26,27 +26,27 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1152056.08188e722768/nixexprs.tar.zst?lastModified=1798271609&rev=08188e72276848880a783b2a36619fe3766f3173",
-    "rev": "08188e72276848880a783b2a36619fe3766f3173",
-    "narHash": "sha256-ImXzMF0uU8QIoXfKlrcpfTsa22ICVBPxGHyh2TgRhAQ=",
-    "lastModified": 1798271609
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1153835.c4761e97a7a1/nixexprs.tar.zst?lastModified=1798465808&rev=c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+    "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+    "narHash": "sha256-R8a1KR9nCLLKNBob20JM3KihzL5r6rT0UgBOqxfIKhw=",
+    "lastModified": 1798465808
   },
   "noctalia": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "d928fbf17a70f2def86da95146f9731d171cb68a",
-    "narHash": "sha256-JXM0ILeGxGYvsKJq0BWAog8u10eqSdiAPlAJWL3Ufx0=",
-    "lastModified": 1798370897,
+    "rev": "1da7c408fbd34a815b65dc43bbe3d7e399c6338e",
+    "narHash": "sha256-HdhyYSxLeT6eNTXZYVec0yK1mMUg0WnhlzJ4uCCqTj8=",
+    "lastModified": 1798462309,
     "public": true
   },
   "umbriel": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "19e814cae20129755d3d038484bfda4739b05dfd",
-    "narHash": "sha256-FMK/OIAdJf9kRR6lbqtvlUrzb5tSnkIugaZvkO3+yu4=",
-    "lastModified": 1798368307,
+    "rev": "f1a614449af2996c4ba33a54685dc494629218ba",
+    "narHash": "sha256-HTLjD4Qp3RZ3AhrKmaMSeR4/qFUX8EKzK3Rpc5NHY2o=",
+    "lastModified": 1798587029,
     "public": true
   }
 }
