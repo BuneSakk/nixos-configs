@@ -172,6 +172,7 @@ services.displayManager.noctalia-greeter = {
   # You can use https://search.nixos.org/ to find more packages (and options).
    environment.systemPackages = with pkgs; [
      microfetch
+     wlr-randr
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
    ];
 
