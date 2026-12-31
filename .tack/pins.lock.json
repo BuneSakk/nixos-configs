@@ -4,6 +4,7 @@
     "gaze": "github:GunduLabs/gaze/v0.7.0",
     "home-manager": "github:nix-community/home-manager",
     "luciole": "github:noctalia-dev/luciole/cachix",
+    "nix-index-database": "github:nix-community/nix-index-database",
     "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
     "noctalia": "github:noctalia-dev/noctalia/cachix",
     "umbriel": "github:noctalia-dev/umbriel/cachix"
@@ -42,6 +43,15 @@
     "rev": "1a7032aeb92eb0ea888326a8dac8c7ca4b32a839",
     "narHash": "sha256-PLLaNhX4mtXdNgpSZ+y4q5UjIyvYwieFQmSo87pJEZ4=",
     "lastModified": 1798734344,
+    "public": true
+  },
+  "nix-index-database": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "nix-index-database",
+    "rev": "ba314c10f17fbbf1c07e3138c057b65af9d373cb",
+    "narHash": "sha256-m4/Px/hEb88eB3JI6fzZzzCkZIYVeFSjzyUIBO4HjLU=",
+    "lastModified": 1798363846,
     "public": true
   },
   "nixpkgs": {

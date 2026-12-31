@@ -184,6 +184,7 @@ services.displayManager.noctalia-greeter = {
    environment.systemPackages = with pkgs; [
      microfetch
      wlr-randr
+     comma
      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
    ];
 

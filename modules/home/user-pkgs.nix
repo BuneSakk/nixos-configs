@@ -1,4 +1,4 @@
-{pkgs, inputs, ...}:
+{ pkgs, inputs, ... }:
 
 {
   home.packages = with pkgs; [
@@ -10,8 +10,10 @@
     vscode
     bat
     nixd
+    nixfmt
+    inputs.nix-index-database.packages.${pkgs.stdenv.hostPlatform.system}.comma-with-db
     eza
-    nil 
+    nil
     papers
     showtime
     loupe

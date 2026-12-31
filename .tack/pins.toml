@@ -88,3 +88,9 @@ url = "github:GunduLabs/gaze/v0.7.0"
 [inputs.fzf-fish]
 url = "github:PatrickF1/fzf.fish"
 type = "fetch"
+
+[inputs.nix-index-database]
+url = "github:nix-community/nix-index-database"
+
+[inputs.nix-index-database.follows]
+nixpkgs = "nixpkgs"
