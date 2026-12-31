@@ -1,10 +1,7 @@
-{pkgs, ...}:
-
-{
-
-  programs.starship.enableFishIntegration = true;
-  
-  home.packages = [ 
-  pkgs.starship 
-];
+{pkgs, ...}: {
+  xdg.configFile."starship.toml".source = ./../dotfiles/starship/starship.toml;
+  programs.starship = {
+    enable = true;
+    enableFishIntegration = true;
+  };
 }
