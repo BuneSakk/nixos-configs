@@ -49,7 +49,7 @@
        corner_radius = 15;
        blur = {
          passes = 2;
-         radius = 3;
+         radius = 5;
          noise = 0.02;
          client_requests = false;
        };
