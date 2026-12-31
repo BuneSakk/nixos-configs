@@ -9,6 +9,7 @@
   nix.settings = {
     extra-substituters = [ "https://noctalia.cachix.org" "https://packages.gundulabs.com/nix" ];
     extra-trusted-public-keys = [ "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4=" "packages.gundulabs.com-1:uY5WonaqWCfZZgW0ICD5iCOKYykuy/8uwKko9g2z0AQ=" ];
+    experimental-features = [ "nix-command" "flakes" "pipe-operators" ];
   };
 
   imports =
@@ -190,7 +191,6 @@ services.displayManager.noctalia-greeter = {
    maple-mono.NF
    ];
 
-   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
