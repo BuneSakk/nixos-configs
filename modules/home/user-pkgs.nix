@@ -1,6 +1,8 @@
-{ pkgs, inputs, ... }:
-
 {
+  pkgs,
+  inputs,
+  ...
+}: {
   home.packages = with pkgs; [
     helix
     fd
@@ -10,7 +12,7 @@
     vscode
     bat
     nixd
-    nixfmt
+    alejandra
     inputs.nix-index-database.packages.${pkgs.stdenv.hostPlatform.system}.comma-with-db
     eza
     nil
