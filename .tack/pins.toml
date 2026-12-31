@@ -84,3 +84,7 @@ url = "github:noctalia-dev/umbriel/cachix"
 
 [inputs.gaze]
 url = "github:GunduLabs/gaze/v0.7.0"
+
+[inputs.fzf-fish]
+url = "github:PatrickF1/fzf.fish"
+type = "fetch"

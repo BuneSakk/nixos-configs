@@ -18,5 +18,11 @@
       lt="eza -T --color=always --group-directories-first --icons=always"; 
       lta="eza -aT --color=always --group-directories-first --icons=always"; 
     };
+    plugins = [
+        {
+            name = "fzf-fish";
+            src = inputs.fzf-fish;
+        }
+    ];
   };
 }
