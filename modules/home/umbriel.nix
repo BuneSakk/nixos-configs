@@ -22,6 +22,15 @@
         touchpad = {
           natural_scroll = true;
           disable_while_typing = true;
+          gestures = {
+            three_finger = {
+              pinch = "overview_spread";
+              pinch_multiplier = 2.0;
+            };
+            four_finger = {
+              pinch = "zoom";
+            };
+          };
         };
         cursor = {
           theme = "ComixCursors-White";
