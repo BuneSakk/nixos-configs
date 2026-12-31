@@ -4,7 +4,6 @@
   ...
 }: {
   home.packages = with pkgs; [
-    helix
     fd
     fzf
     btop
