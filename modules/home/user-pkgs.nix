@@ -14,7 +14,6 @@
     alejandra
     inputs.nix-index-database.packages.${pkgs.stdenv.hostPlatform.system}.comma-with-db
     eza
-    nil
     papers
     showtime
     loupe
