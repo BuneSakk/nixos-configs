@@ -6,6 +6,7 @@
   home.packages = with pkgs; [
     fd
     fzf
+    sonora
     btop
     dwt1-shell-color-scripts
     vscode
