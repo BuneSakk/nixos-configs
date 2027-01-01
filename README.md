@@ -26,4 +26,4 @@ Belcome to bunix, the most beautiful koonfig of my time.
 
 Very basic and is ever-evolving. You might see masive changes in a single commit, becuz I like to test changes before pushing. 
 
-
+# Note - Mirrored between [github](https://github.com/BuneSakk/nixos-configs/tree/main) and [tangled](https://tangled.org/bunesakk.tngl.sh/bunix).
