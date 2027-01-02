@@ -70,17 +70,11 @@ url = "github:nix-community/home-manager"
 [inputs.home-manager.follows]
 nixpkgs = "nixpkgs"
 
-[inputs.luciole]
-url = "github:noctalia-dev/luciole/cachix"
-
 [inputs.nixpkgs]
 url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
 
 [inputs.noctalia]
 url = "github:noctalia-dev/noctalia/cachix"
-
-[inputs.umbriel]
-url = "github:noctalia-dev/umbriel/cachix"
 
 [inputs.gaze]
 url = "github:GunduLabs/gaze/v0.7.0"
@@ -93,4 +87,10 @@ type = "fetch"
 url = "github:nix-community/nix-index-database"
 
 [inputs.nix-index-database.follows]
+nixpkgs = "nixpkgs"
+
+[inputs.pollen]
+url = "github:noctalia-dev/pollen"
+
+[inputs.pollen.follows]
 nixpkgs = "nixpkgs"

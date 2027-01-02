@@ -1,25 +1,25 @@
 # Edit this configuration file to define what should be installed on
 # your system. Help is available in the configuration.nix(5) man page, on
 # https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
-
-{ inputs, config, pkgs, ... }:
-
 {
-
+  inputs,
+  config,
+  pkgs,
+  ...
+}: {
   nix.settings = {
-    extra-substituters = [ "https://noctalia.cachix.org" "https://packages.gundulabs.com/nix" ];
-    extra-trusted-public-keys = [ "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4=" "packages.gundulabs.com-1:uY5WonaqWCfZZgW0ICD5iCOKYykuy/8uwKko9g2z0AQ=" ];
-    experimental-features = [ "nix-command" "flakes" "pipe-operators" ];
+    extra-substituters = ["https://noctalia.cachix.org" "https://packages.gundulabs.com/nix"];
+    extra-trusted-public-keys = ["noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4=" "packages.gundulabs.com-1:uY5WonaqWCfZZgW0ICD5iCOKYykuy/8uwKko9g2z0AQ="];
+    experimental-features = ["nix-command" "flakes" "pipe-operators"];
   };
 
-  imports =
-    [ # Include the results of the hardware scan.
-      ./hardware-configuration.nix
-      inputs.umbriel.nixosModules.default
-      inputs.luciole.nixosModules.default
-      inputs.gaze.nixosModules.default
-    ];
-
+  imports = [
+    # Include the results of the hardware scan.
+    ./hardware-configuration.nix
+    # inputs.umbriel.nixosModules.default
+    # inputs.luciole.nixosModules.default
+    inputs.gaze.nixosModules.default
+  ];
 
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
@@ -61,30 +61,29 @@
     LC_TIME = "en_IN";
   };
 
-services.logind.settings.Login.HandlePowerKey = "suspend";
+  services.logind.settings.Login.HandlePowerKey = "suspend";
 
-services.displayManager.noctalia-greeter = {
-  enable = true;
-  package = pkgs.noctalia-greeter;
- settings = {
-  appearance = {
-    password_style = "random";
-    hide_logo = true;
-    font_family = "Maple Mono NF";
-  };
-  clock = {
-    enabled = true;
-    time_font_size = 98;
-    date_font_size = 40;
-  };
-    cursor = {
-      theme = "bibata";
-      size = 24;
-      path = "/home/arnav/.local/share/icons/";
+  services.displayManager.noctalia-greeter = {
+    enable = true;
+    package = pkgs.noctalia-greeter;
+    settings = {
+      appearance = {
+        password_style = "random";
+        hide_logo = true;
+        font_family = "Maple Mono NF";
+      };
+      clock = {
+        enabled = true;
+        time_font_size = 98;
+        date_font_size = 40;
+      };
+      cursor = {
+        theme = "bibata";
+        size = 24;
+        path = "/home/arnav/.local/share/icons/";
+      };
     };
   };
-};
-
 
   # Configure keymap in X11
   services.xserver.xkb = {
@@ -114,9 +113,9 @@ services.displayManager.noctalia-greeter = {
   users.users."arnav" = {
     isNormalUser = true;
     description = "arnav singh";
-    extraGroups = [ "networkmanager" "wheel" ];
+    extraGroups = ["networkmanager" "wheel"];
     packages = with pkgs; [
-    #  thunderbird
+      #  thunderbird
     ];
   };
 
@@ -129,12 +128,11 @@ services.displayManager.noctalia-greeter = {
   services.gvfs.enable = true;
   services.thermald.enable = true;
   services.flatpak.enable = true;
-  programs.umbriel.enable = true;
-  programs.luciole.enable = true;
+  # programs.umbriel.enable = true;
+  # programs.luciole.enable = true;
   services.upower.enable = true;
   services.power-profiles-daemon.enable = true;
   services.gnome.gnome-keyring.enable = true;
-
 
   # Gaze - Face Unlock
   services.gaze = {
@@ -142,14 +140,13 @@ services.displayManager.noctalia-greeter = {
     gui.enable = true;
   };
 
-
- # VK driver files, location
- environment.sessionVariables.VK_DRIVER_FILES = "/run/opengl-driver/share/vulkan/icd.d/intel_icd.x86_64.json";
+  # VK driver files, location
+  environment.sessionVariables.VK_DRIVER_FILES = "/run/opengl-driver/share/vulkan/icd.d/intel_icd.x86_64.json";
 
   hardware.graphics = {
     enable = true;
     extraPackages = with pkgs; [
-      vpl-gpu-rt 
+      vpl-gpu-rt
     ];
   };
 
@@ -158,21 +155,20 @@ services.displayManager.noctalia-greeter = {
     enable = true;
     binfmt = true;
     package = pkgs.appimage-run.override {
-      extraPkgs = pkgs: [ pkgs.webkitgtk_4_1  pkgs.libsoup_3];
-    }
-    ;
+      extraPkgs = pkgs: [pkgs.webkitgtk_4_1 pkgs.libsoup_3];
+    };
   };
 
   xdg.portal = {
-  enable = true;
-  config.umbriel = {
-    default = [ "umbriel" "gtk" ];
-    "org.freedesktop.impl.portal.FileChooser" = [ "luciole" ];
-    "org.freedesktop.impl.portal.Secret" = ["gnome-keyring"];
-  };
+    enable = true;
+    config.umbriel = {
+      default = ["umbriel" "gtk"];
+      "org.freedesktop.impl.portal.FileChooser" = ["luciole"];
+      "org.freedesktop.impl.portal.Secret" = ["gnome-keyring"];
+    };
   };
 
-   programs.nh = {
+  programs.nh = {
     enable = true;
     clean.enable = true;
     clean.extraArgs = "--keep 3 --keep-one";
@@ -181,17 +177,16 @@ services.displayManager.noctalia-greeter = {
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
-   environment.systemPackages = with pkgs; [
-     microfetch
-     wlr-randr
-     comma
-     inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
-   ];
+  environment.systemPackages = with pkgs; [
+    microfetch
+    wlr-randr
+    comma
+    inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
+  ];
 
-   fonts.packages = with pkgs; [
-   maple-mono.NF
-   ];
-
+  fonts.packages = with pkgs; [
+    maple-mono.NF
+  ];
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
@@ -235,5 +230,4 @@ services.displayManager.noctalia-greeter = {
   #
   # For more information, see `man configuration.nix` or https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion .
   system.stateVersion = "26.05"; # Did you read the comment?
-
 }

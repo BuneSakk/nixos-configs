@@ -11,10 +11,14 @@
     };
     nixosConfigurations.komrade = inputs.nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
-      specialArgs = {inherit inputs;};
+      specialArgs = {
+        inherit inputs;
+        pollen = inputs.pollen;
+      };
       modules = [
         ./host/laptop/configuration.nix
         inputs.home-manager.nixosModules.default
+        ./pollen.nix
         {
           home-manager = {
             useGlobalPkgs = true;
