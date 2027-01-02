@@ -1,32 +1,24 @@
-{ inputs, config, pkgs, ... }:
-
-{
-    imports = [
-     inputs.umbriel.homeModules.default
-     inputs.luciole.homeModules.default
-   ];
+{inputs, ...}: {
+  imports = [
+    inputs.pollen.homeModules.default
+  ];
 
   programs.umbriel = {
     enable = true;
     settings = {
-      general.autostart = [ "noctalia" ];
       general.show_cheatsheet = false;
       environment.ELECTRON_OZONE_PLATFORM_HINT = "auto";
       output.eDP-1 = {
         mode = "2880x1800@120.000";
         scale = 1.75;
         hdr = "off";
-        workspaces = [ "🐅" "🐄" "💤" "🐑" "🐊" ];
+        workspaces = ["🐅" "🐄" "💤" "🐑" "🐊"];
       };
       input = {
         touchpad = {
           natural_scroll = true;
           disable_while_typing = true;
           gestures = {
-            three_finger = {
-              pinch = "overview_spread";
-              pinch_multiplier = 2.0;
-            };
             four_finger = {
               pinch = "zoom";
             };
@@ -44,82 +36,58 @@
           follows_mouse_max_scroll = 0;
         };
       };
- 
-     include.optional = {
-       files = [
-        "~/.config/umbriel/noctalia.toml"
-       ];
-     };
-     
-     appearance = {
-       border_width = 0;
-       outer_border_width = 0;
-       prefer_no_csd = true;
-       corner_radius = 15;
-       blur = {
-         passes = 2;
-         radius = 5;
-         noise = 0.02;
-         client_requests = false;
-       };
-     };
 
+      include.optional = {
+        files = [
+          "~/.config/umbriel/noctalia.toml"
+        ];
+      };
 
-     layer_rule = [
-       {
-        match.namespace = ''^noctalia-(bar-[^"]+|notification|dock|panel|attached-panel|osd)$'';
-        blur = true;
-        blur_ignore_alpha = 0.2;
-        blur_optimized = false;
-     }
-   ];
+      appearance = {
+        border_width = 0;
+        outer_border_width = 0;
+        prefer_no_csd = true;
+        corner_radius = 15;
+        blur = {
+          passes = 2;
+          radius = 5;
+          noise = 0.02;
+          client_requests = false;
+        };
+      };
 
-       window_rule = [
+      window_rule = [
+        {
+          blur = true;
+          blur_optimized = false;
+        }
 
-       {
-        blur = true;
-        blur_optimized = false;
-       }
+        {
+          match.is_alone = true;
+          match.is_only_window = true;
+          default_maximize = true;
+        }
 
-
-       {
-        match.is_alone = true;
-        match.is_only_window = true;
-        default_maximize = true;
-       }
-
-
-     {
-       match.app_id = "^dev.noctalia.Noctalia$";
-       default_floating = true;
-     }
-
-     {
-      match.app_id = "^dev.noctalia.luciole$";
-      default_floating = true;
-     }
-
-     {
-       match.app_id = "firefox";
-       default_maximize = true;
-     }
-
-   ];
+        {
+          match.app_id = "^dev.noctalia.luciole$";
+          default_floating = true;
+        }
+      ];
 
       layout = {
-          gap = 5;
+        gap = 5;
       };
 
       keybinds = {
         "Mod+Return" = "spawn ghostty";
         "Mod+Q" = "window-close";
-        "Mod+Space" = "spawn noctalia msg panel-toggle launcher";
-        "Mod+V" = "spawn noctalia msg panel-toggle clipboard";
-        "Mod+W" = "spawn noctalia msg panel-toggle wallpaper";
-        "Mod+Shift+S" = "spawn noctalia msg screenshot-region";
-        "Print" = "spawn noctalia msg screenshot-fullscreen";
-        "Mod+L" = "spawn noctalia msg session lock ";
-        "Mod+I" = "spawn noctalia msg settings-toggle";
+        "Mod+Space" = "spawn pollen-msg panel-toggle launcher";
+        "Mod+V" = "spawn pollen-msg panel-toggle clipboard";
+        "Mod+W" = "spawn pollen-msg panel-toggle wallpaper";
+        "Mod+Shift+S" = "spawn pollen-msg screenshot-region";
+        "Print" = "spawn pollen-msg screenshot-fullscreen";
+        "Mod+L" = "spawn pollen-msg session lock ";
+        "Mod+I" = "spawn pollen-msg settings-toggle";
         "Mod+E" = "spawn luciole";
         "Mod+B" = "spawn /home/arnav/AppImages/helium.appimage";
         "Mod+F" = "window-toggle-maximize-to-edges";
@@ -144,20 +112,46 @@
         "Mod+T" = "window-toggle-floating";
         "Mod+Alt+Space" = "scratchpad-toggle";
         "Mod+Shift+Space" = "window-toggle-scratchpad";
-        "Alt+Tab" = "spawn noctalia msg window-switcher";
-        "Mod+Comma" = "spawn noctalia msg panel-toggle control-center";
-        "Mod+Period" = "spawn noctalia msg panel-toggle launcher '/emo '";
-        "Mod+Escape" = "spawn noctalia msg panel-toggle session";
-        "Mod+P" = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel";
-        "Mod+A" = "spawn noctalia msg caffeine-toggle";
-        "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up"; allow_when_locked = true; };
-        "XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down"; allow_when_locked = true; };
-        "XF86AudioMute" = { action = "spawn noctalia msg volume-mute"; allow_when_locked = true; repeat = false; };
-        "Mod+Shift+XF86TouchpadOff" = { action = "spawn noctalia msg media toggle"; allow_when_locked = true; repeat = false; };
-        "Mod+Shift+Right" = { action = "spawn noctalia msg media next"; allow_when_locked = true; };
-        "Mod+Shift+Left" = { action = "spawn noctalia msg media previous"; allow_when_locked = true; };
-        "XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up"; allow_when_locked = true; };
-        "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down"; allow_when_locked = true; };
+        "Alt+Tab" = "spawn pollen-msg window-switcher";
+        "Mod+Comma" = "spawn pollen-msg panel-toggle control-center";
+        "Mod+Period" = "spawn pollen-msg panel-toggle launcher '/emo '";
+        "Mod+Escape" = "spawn pollen-msg panel-toggle session";
+        "Mod+P" = "spawn pollen-msg panel-toggle noctalia/umbriel-companion:panel";
+        "Mod+A" = "spawn pollen-msg caffeine-toggle";
+        "XF86AudioRaiseVolume" = {
+          action = "spawn pollen-msg volume-up";
+          allow_when_locked = true;
+        };
+        "XF86AudioLowerVolume" = {
+          action = "spawn pollen-msg volume-down";
+          allow_when_locked = true;
+        };
+        "XF86AudioMute" = {
+          action = "spawn pollen-msg volume-mute-toggle";
+          allow_when_locked = true;
+          repeat = false;
+        };
+        "Mod+Shift+XF86TouchpadOff" = {
+          action = "spawn pollen-msg media-toggle";
+          allow_when_locked = true;
+          repeat = false;
+        };
+        "Mod+Shift+Right" = {
+          action = "spawn pollen-msg media-next";
+          allow_when_locked = true;
+        };
+        "Mod+Shift+Left" = {
+          action = "spawn pollen-msg media-previous";
+          allow_when_locked = true;
+        };
+        "XF86MonBrightnessUp" = {
+          action = "spawn pollen-msg brightness-up";
+          allow_when_locked = true;
+        };
+        "XF86MonBrightnessDown" = {
+          action = "spawn pollen-msg brightness-down";
+          allow_when_locked = true;
+        };
       };
     };
   };

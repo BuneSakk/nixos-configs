@@ -17,6 +17,7 @@
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
     # inputs.umbriel.nixosModules.default
+    inputs.pollen.nixosModules.pollen-login
     # inputs.luciole.nixosModules.default
     inputs.gaze.nixosModules.default
   ];
@@ -63,28 +64,6 @@
 
   services.logind.settings.Login.HandlePowerKey = "suspend";
 
-  services.displayManager.noctalia-greeter = {
-    enable = true;
-    package = pkgs.noctalia-greeter;
-    settings = {
-      appearance = {
-        password_style = "random";
-        hide_logo = true;
-        font_family = "Maple Mono NF";
-      };
-      clock = {
-        enabled = true;
-        time_font_size = 98;
-        date_font_size = 40;
-      };
-      cursor = {
-        theme = "bibata";
-        size = 24;
-        path = "/home/arnav/.local/share/icons/";
-      };
-    };
-  };
-
   # Configure keymap in X11
   services.xserver.xkb = {
     layout = "us";
@@ -121,6 +100,7 @@
 
   # Install firefox.
   # programs.firefox.enable = true;
+  services.displayManager.pollen-login.enable = true;
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
@@ -138,6 +118,20 @@
   services.gaze = {
     enable = true;
     gui.enable = true;
+  };
+
+  security.pam.services.pollen-login-face = {
+    startSession = true;
+    gaze.enable = true;
+    rules.auth.gaze.args = ["local"];
+    unixAuth = false;
+    fprintAuth = false;
+  };
+
+  security.pam.services.pollen-unlock-face = {
+    gaze.enable = true;
+    unixAuth = false;
+    fprintAuth = false;
   };
 
   # VK driver files, location

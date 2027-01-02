@@ -11,10 +11,8 @@
     };
     nixosConfigurations.komrade = inputs.nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
-      specialArgs = {
-        inherit inputs;
-        pollen = inputs.pollen;
-      };
+      specialArgs = {inherit inputs;};
+      specialArgs.pollen = (import ./.tack).pollen;
       modules = [
         ./host/laptop/configuration.nix
         inputs.home-manager.nixosModules.default

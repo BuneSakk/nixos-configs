@@ -91,6 +91,3 @@ nixpkgs = "nixpkgs"
 
 [inputs.pollen]
 url = "github:noctalia-dev/pollen"
-
-[inputs.pollen.follows]
-nixpkgs = "nixpkgs"
