@@ -64,9 +64,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "pollen",
-    "rev": "ce1b5f99c4e861fc326ef1fa04acfcdab84513c0",
-    "narHash": "sha256-X8bNhA8BAsuTkQwpDA5o1Uz5VkwjbG0xz/QaFOo5p6A=",
-    "lastModified": 1798883476,
+    "rev": "f1a916e90c9be99b5a7838459b579bb82b872f8b",
+    "narHash": "sha256-74I+rShAzZJwYzcQip2mo6XAMWErjAT7x2dE57gwX3o=",
+    "lastModified": 1798886811,
     "public": true
   }
 }

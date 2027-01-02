@@ -12,6 +12,7 @@
     vscode
     bat
     nixd
+    gpu-screen-recorder
     alejandra
     inputs.nix-index-database.packages.${pkgs.stdenv.hostPlatform.system}.comma-with-db
     eza

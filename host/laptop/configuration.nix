@@ -101,7 +101,7 @@
   # Install firefox.
   # programs.firefox.enable = true;
   services.displayManager.pollen-login.enable = true;
-
+  # services.displayManager.pollen-login.keyring = "system";
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
   programs.tack.enable = true;
